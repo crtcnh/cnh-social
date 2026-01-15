@@ -1,0 +1,8 @@
+{
+  "name": "Simulador de Aprovação Inteligente",
+  "description": "Uma plataforma moderna para simulação automática de crédito e aprovação baseada em inteligência artificial, fornecendo análises detalhadas e feedback instantâneo.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
